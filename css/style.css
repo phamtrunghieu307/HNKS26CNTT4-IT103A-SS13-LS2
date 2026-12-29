@@ -1,6 +1,5 @@
 /* Mũ Xinh Đi Học - viết theo hướng ưu tiên điện thoại trước (mobile-first) */
 
-/* Thiết lập chung */
 * {
   box-sizing: border-box;
 }
@@ -30,7 +29,7 @@ img {
   height: auto;
 }
 
-/* Phần đầu trang: điện thoại xếp dọc, có nút Menu để mở danh sách */
+/* Phần đầu trang: điện thoại xếp dọc, menu luôn hiện */
 .site-header {
   display: flex;
   flex-direction: column;
@@ -47,18 +46,8 @@ img {
   color: #2e6b3f;
 }
 
-.menu-button {
-  display: block;
-  padding: 8px 14px;
-  border: 1px solid #c9b8a6;
-  border-radius: 8px;
-  font-weight: 700;
-  color: #3d2c1e;
-  background-color: #ffffff;
-}
-
 .main-nav {
-  display: none;
+  display: block;
 }
 
 .main-nav ul {
@@ -137,7 +126,7 @@ main {
 
 .add-link {
   display: block;
-  padding: 4px 10px;
+  padding: 11px 10px;
   border-radius: 6px;
   font-size: 0.875rem;
   font-weight: 700;
@@ -182,18 +171,6 @@ main {
 
 /* Máy tính bảng: từ 768 px */
 @media (min-width: 768px) {
-  .main-nav {
-    display: block;
-  }
-
-  .menu-button {
-    display: none;
-  }
-
-  .filter-panel {
-    display: block;
-  }
-
   main {
     padding: 24px 32px;
   }
@@ -224,6 +201,7 @@ main {
   }
 
   .filter-panel {
+    display: block;
     flex: 0 0 220px;
   }
 
